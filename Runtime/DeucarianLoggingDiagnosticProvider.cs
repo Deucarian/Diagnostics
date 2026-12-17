@@ -22,7 +22,7 @@ namespace Deucarian.Diagnostics
 
         public string DisplayName
         {
-            get { return "Deucarian Logging"; }
+            get { return "KernKit Logging"; }
         }
 
         public void Collect(DiagnosticReportBuilder builder)

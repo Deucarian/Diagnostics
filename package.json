@@ -1,11 +1,11 @@
 {
   "name": "com.deucarian.diagnostics",
-  "displayName": "Deucarian Diagnostics",
+  "displayName": "KernKit Diagnostics",
   "version": "0.2.4",
   "unity": "2021.3",
-  "description": "Local diagnostics snapshots, providers, JSON export, and developer-facing runtime/editor views for Deucarian Unity projects.",
+  "description": "Local diagnostics snapshots, providers, JSON export, and developer-facing runtime/editor views for Unity projects using KernKits.",
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "diagnostics",
     "debug",
     "snapshot",
