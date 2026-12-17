@@ -18,7 +18,7 @@ namespace Deucarian.Diagnostics.Tests
             DiagnosticReport report = builder.Build();
 
             Assert.AreEqual(DiagnosticSeverity.Error, report.Severity);
-            Assert.AreEqual("Deucarian Logging", report.Sections[0].Title);
+            Assert.AreEqual("KernKit Logging", report.Sections[0].Title);
             Assert.AreEqual("1", report.Sections[0].Items[1].Value);
             Assert.AreEqual("1", report.Sections[0].Items[2].Value);
         }

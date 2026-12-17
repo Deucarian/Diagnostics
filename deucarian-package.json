@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.diagnostics",
-  "displayName": "Deucarian Diagnostics",
+  "displayName": "KernKit Diagnostics",
   "samplePolicy": "tool",
   "ownedCapabilities": [
     "diagnostics"
