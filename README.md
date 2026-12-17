@@ -1,4 +1,4 @@
-# Deucarian Diagnostics
+# KernKit Diagnostics
 
 ## In-window navigation
 
@@ -23,7 +23,7 @@ It provides:
 - JSON export/copy support through Newtonsoft.Json,
 - an optional runtime overlay that can be manually added or toggled from the editor,
 - an editor Diagnostics Window under **Tools > Deucarian > Diagnostics...**,
-- an explicit Deucarian Logging integration helper.
+- an explicit KernKit Logging integration helper.
 
 This package is not analytics, telemetry, remote logging, crash reporting, or an upload platform. It does not send data anywhere.
 
@@ -32,7 +32,7 @@ This package is not analytics, telemetry, remote logging, crash reporting, or an
 - You need explicit local diagnostic snapshots from runtime systems.
 - You want a development/runtime overlay that can copy report JSON.
 - You need an editor diagnostics view under **Tools > Deucarian > Diagnostics...**.
-- You want recent Deucarian Logging entries to appear in local diagnostic reports after opt-in.
+- You want recent KernKit Logging entries to appear in local diagnostic reports after opt-in.
 
 ## When not to use it
 
@@ -42,7 +42,7 @@ This package is not analytics, telemetry, remote logging, crash reporting, or an
 
 ## Install
 
-Install through the Deucarian Package Installer or Unity Package Manager.
+Install through KernKit Package Installer or Unity Package Manager.
 
 Stable:
 
@@ -108,7 +108,7 @@ Import **Diagnostics Demo** from Package Manager. It includes:
 - `DiagnosticSeverity` and `DiagnosticSeverityUtility`: severity values and helpers.
 - `DiagnosticsJsonExporter`: Newtonsoft.Json export for reports.
 - `DiagnosticsLog`: package-owned logging categories.
-- `DeucarianLoggingDiagnosticsInstaller`: opt-in bridge that registers recent Deucarian Logging entries.
+- `DeucarianLoggingDiagnosticsInstaller`: opt-in bridge that registers recent KernKit Logging entries.
 - `RuntimeDiagnosticsOverlay`: optional runtime view that displays and copies snapshots.
 
 ## Integrations
@@ -150,7 +150,7 @@ Provider exceptions are captured as diagnostic error sections so one failing pro
 
 ## Logging integration
 
-Diagnostics can expose recent Deucarian Logging entries when you opt in to a ring buffer sink:
+Diagnostics can expose recent KernKit Logging entries when you opt in to a ring buffer sink:
 
 ```csharp
 using Deucarian.Diagnostics;
@@ -181,7 +181,7 @@ The overlay is intended for Editor and development/debug builds. It does not cre
 
 Open **Tools > Deucarian > Diagnostics...**.
 
-The window uses the shared Deucarian responsive workbench without a large package
+The window uses the shared KernKits responsive workbench without a large package
 header. Its toolbar contains **Refresh**, the active-scene **Runtime Overlay**
 toggle, and the current snapshot summary. **Copy JSON** remains available in the
 shared footer alongside the aggregate severity and package version. Snapshot
@@ -226,7 +226,7 @@ git diff --check
 ## Architecture / Contributor Notes
 
 - [AGENTS.md](AGENTS.md) contains repository-specific ownership and Codex guidance.
-- Deucarian architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
+- KernKits architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
 - Capability ownership is tracked in [CAPABILITY_OWNERSHIP.md](https://github.com/Deucarian/Package-Registry/blob/develop/CAPABILITY_OWNERSHIP.md).
 
 ## License

@@ -73,7 +73,7 @@ namespace Deucarian.Diagnostics
         private void DrawHeader()
         {
             DiagnosticSeverity severity = report != null ? report.Severity : DiagnosticSeverity.Info;
-            GUILayout.Label("Deucarian Diagnostics", titleStyle);
+            GUILayout.Label("KernKit Diagnostics", titleStyle);
             GUILayout.Space(4f);
             GUILayout.Label(
                 "Status: " + severity
